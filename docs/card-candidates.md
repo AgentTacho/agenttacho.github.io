@@ -18,7 +18,7 @@ The app pull request that ships a card-worthy feature adds its entry here in a s
 
 ### Reset countdown
 
-- **App**: AgentTacho spec 046, Most Severe Window and Reset Countdown
+- **App**: AgentTacho spec 046, Most Severe Window and Reset Countdown ([app PR #14](https://github.com/AgentTacho/agenttacho/pull/14))
 - **Status**: planned
 - **Shot idea**: The demo menu bar with a Fable limit showing its remaining reset time and another account highlighting a window at a warning threshold.
 - **Card copy draft**: See how long you have to wait when Claude or Codex hits a limit. The menu bar names the window or model and counts down to its reset.
