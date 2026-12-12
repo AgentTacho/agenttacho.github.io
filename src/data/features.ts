@@ -14,9 +14,9 @@ export const featureRows: { label: string; features: Feature[] }[] = [
     features: [
       {
         title: 'Usage at a glance',
-        body: 'Every plan limit with its reset time, live from the provider, and an orange pace note when you are running ahead. Expand an account to see tokens by model, project and harness.',
+        body: 'The bar and dropdown highlight the plan window that needs attention. See every window’s reset time and get an orange pace note when you are running ahead. Expand an account to see tokens by model, project and harness.',
         stem: 'glance',
-        alt: 'The dropdown with plan limits and their reset times, a pace note, and one account’s details expanded',
+        alt: 'The dropdown showing the window that needs attention, plan reset times, and one account’s details expanded',
       },
       {
         title: 'Budgets you define',
@@ -54,9 +54,9 @@ export const featureRows: { label: string; features: Feature[] }[] = [
       },
       {
         title: 'Your bar, your way',
-        body: 'Pick the entries and their order with a live preview. Show levels as colored text, as a pill, or not at all.',
+        body: 'Pick the entries and their order with a live preview. Choose how levels appear and whether the bar counts down to reset at a real limit.',
         stem: 'menubar-settings',
-        alt: 'The live preview of the bar with the levels as orange and red pills, and the level color set to Pill',
+        alt: 'Menu Bar Settings with orange and red pills in the preview and the reset countdown checkbox',
       },
     ],
   },
